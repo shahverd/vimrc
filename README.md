@@ -17,5 +17,5 @@ git clone https://github.com/shahverd/vimrc ~/.vim && vim
 **vim**
 
 ```sh
-vim -c 'e https://raw.githubusercontent.com/shahverd/vimrc/HEAD/vimrc' -c 'w! ~/.vimrc' -c 'qa' && vim
+vim -c 'e https://vim.shahverd.ir/vimrc' -c 'w! ~/.vimrc' -c 'qa' && vim
 ```
