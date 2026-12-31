@@ -5,7 +5,7 @@ My Vim configuration. Any one of the commands below is enough to install it.
 **curl**
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/shahverd/vimrc/HEAD/vimrc -o ~/.vimrc && vim +q
+curl -fsSL https://vim.shahverd.ir -o ~/.vimrc && vim +q
 ```
 
 **git**
